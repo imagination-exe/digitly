@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Kovli Barbershop · Herrencoiffeur in Wolfhausen</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Vorschau: Website-Entwurf von DIGITLY für The Kovli Barbershop in Wolfhausen.">
+<link rel="preload" href="fonts/bebas.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image">
+<style>
+@font-face{font-family:Bebas;src:url(fonts/bebas.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#0e0e0e;--bg2:#161616;--line:#2a2a2a;--ink:#f3efe7;--mute:#a7a29a;--gold:#c9a45c;--red:#b5302c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.disp{font-family:Bebas,Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:.92}
+.eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+
+/* Vorschau-Hinweis */
+.pv{background:var(--gold);color:#16130d;font-size:13.5px;text-align:center;padding:8px 16px;font-weight:500}
+.pv b{font-weight:700}.pv a{text-decoration:underline}
+
+/* Kopf */
+header{position:absolute;inset:auto 0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{display:flex;align-items:center;gap:12px}
+.mark{width:44px;height:44px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:Bebas,sans-serif;font-size:22px;letter-spacing:.04em}
+.logo span{display:block;line-height:1.05}
+.logo .n{font-family:Bebas,sans-serif;font-size:26px;letter-spacing:.06em}
+.logo .s{font-size:11px;letter-spacing:.24em;color:var(--mute);text-transform:uppercase}
+.links{display:flex;gap:30px;font-size:15px;color:#d9d4cb}
+.links a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15.5px;transition:transform .15s,background .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn-gold{background:var(--gold);color:#15120c}
+.btn-gold:hover{background:#d8b56e}
+.btn-line{border:1.5px solid rgba(243,239,231,.55)}
+.btn-line:hover{border-color:var(--ink);background:rgba(255,255,255,.06)}
+.btn svg{width:18px;height:18px}
+
+/* Hero */
+.hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;object-position:60% 30%;transform:scale(1.04);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,14,.92) 0%,rgba(14,14,14,.7) 42%,rgba(14,14,14,.15) 75%),linear-gradient(0deg,var(--bg) 0%,transparent 35%)}
+.hero .wrap{position:relative;z-index:2;padding:150px 0 90px}
+.hero h1{font-size:clamp(58px,8vw,112px);margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{max-width:470px;color:#d6d1c8;font-size:18.5px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;font-size:14.5px;color:#cfc9bf}
+.facts div{display:flex;align-items:center;gap:9px}
+.dot{width:9px;height:9px;border-radius:50%;background:#5bbd72;box-shadow:0 0 0 4px rgba(91,189,114,.18)}
+.dot.off{background:var(--red);box-shadow:0 0 0 4px rgba(181,48,44,.2)}
+
+/* Laufband */
+.band{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0;background:var(--bg2)}
+.band div{display:inline-block;animation:mq 32s linear infinite;font-family:Bebas,sans-serif;font-size:30px;letter-spacing:.08em;color:#4d4a45}
+.band span{color:var(--gold);margin:0 26px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+.head h2{font-size:clamp(48px,6vw,80px);margin-top:10px}
+.head p{max-width:400px;color:var(--mute)}
+
+/* Preise */
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:0 70px}
+.item{padding:22px 0;border-bottom:1px solid var(--line)}
+.row{display:flex;align-items:baseline;gap:14px}
+.row h3{font-family:Bebas,sans-serif;font-weight:400;font-size:30px;letter-spacing:.03em}
+.row i{flex:1;border-bottom:1.5px dotted #444;transform:translateY(-6px)}
+.row b{font-family:Bebas,sans-serif;font-weight:400;font-size:30px;color:var(--gold);letter-spacing:.03em}
+.item p{color:var(--mute);font-size:15px;margin-top:2px}
+.note{margin-top:28px;font-size:14px;color:#8a857d;border-left:2px solid var(--gold);padding-left:14px}
+
+/* Galerie */
+.gal{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:300px 300px;gap:14px}
+.gal figure{overflow:hidden;border-radius:6px;position:relative}
+.gal figure:first-child{grid-row:span 2}
+.gal img{transition:transform .6s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:16px;bottom:14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;background:rgba(14,14,14,.75);padding:6px 10px;border-radius:4px}
+.ig{grid-column:span 2;background:var(--bg2);border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column;justify-content:center;padding:34px 38px}
+.ig .disp{font-size:44px;margin:8px 0 14px}
+.ig a{color:var(--gold);font-weight:600}
+
+/* Warum */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:34px 30px}
+.card .num{font-family:Bebas,sans-serif;font-size:56px;color:var(--gold);line-height:1}
+.card h3{font-family:Bebas,sans-serif;font-weight:400;font-size:32px;letter-spacing:.03em;margin:14px 0 8px}
+.card p{color:var(--mute);font-size:15.5px}
+
+/* Zeiten + Anfahrt */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.box{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:40px}
+.box h3{font-family:Bebas,sans-serif;font-weight:400;font-size:40px;letter-spacing:.03em;margin-bottom:20px}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);color:#d6d1c8}
+.hours div.today{color:var(--gold);font-weight:600}
+.hours div.closed span:last-child{color:#6f6a63}
+.addr{font-size:22px;line-height:1.45;margin-bottom:26px}
+.box .btn{margin-top:6px}
+.map{margin-top:26px;height:170px;border-radius:6px;overflow:hidden;position:relative;background:
+ radial-gradient(circle at 58% 46%,var(--gold) 0 7px,transparent 8px),
+ repeating-linear-gradient(32deg,transparent 0 38px,#232323 38px 40px),
+ repeating-linear-gradient(-58deg,transparent 0 54px,#232323 54px 57px),#1b1b1b}
+.map span{position:absolute;left:58%;top:46%;transform:translate(-50%,-150%);background:var(--gold);color:#15120c;font-size:12px;font-weight:700;padding:5px 10px;border-radius:4px;white-space:nowrap}
+
+footer{border-top:1px solid var(--line);padding:46px 0 120px;color:var(--mute);font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+
+/* Handy-Leiste */
+.mbar{display:none}
+@media (max-width:860px){
+ .links{display:none}
+ .nav .btn{padding:11px 18px;font-size:14px}
+ .hero .wrap{padding:130px 0 110px}
+ .hero::after{background:linear-gradient(0deg,var(--bg) 8%,rgba(14,14,14,.72) 55%,rgba(14,14,14,.35) 100%)}
+ section{padding:76px 0}
+ .prices,.visit,.why{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr 1fr;grid-template-rows:240px 240px auto}
+ .gal figure:first-child{grid-row:auto;grid-column:span 2}
+ .box{padding:28px}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:10px}
+ .mbar a{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="pv"><b>Vorschau</b> · Unverbindlicher Website-Entwurf von <a href="https://digitly.ch">DIGITLY</a> für The Kovli Barbershop. Fotos und Preise sind Platzhalter.</div>
+
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top"><div class="mark">K</div><span><span class="n">The Kovli</span><span class="s">Barbershop · Wolfhausen</span></span></a>
+  <nav class="links"><a href="#preise">Preise</a><a href="#galerie">Galerie</a><a href="#besuch">Öffnungszeiten</a></nav>
+  <a class="btn btn-gold" href="tel:+41445588864"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Anrufen</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <picture><img src="img/hero.webp" alt="Barber schneidet einen Fade" fetchpriority="high"></picture>
+ <div class="wrap">
+  <div class="eyebrow">Herrencoiffeur in Wolfhausen</div>
+  <h1 class="disp">Frische Cuts<br>in <em>Wolfhausen.</em></h1>
+  <p class="lead">Fades, Bart und Braids an der Landstrasse 26. Komm mit oder ohne Termin vorbei. Wir nehmen uns Zeit für deinen Schnitt.</p>
+  <div class="cta">
+   <a class="btn btn-gold" href="tel:+41445588864"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>044 558 88 64</a>
+   <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Landstrasse+26+8633+Wolfhausen" target="_blank" rel="noopener">Route planen</a>
+  </div>
+  <div class="facts">
+   <div><span class="dot" id="dot"></span><span id="status">Di–Fr 9–19 Uhr · Sa 9–17 Uhr</span></div>
+   <div>✂ Mit oder ohne Termin</div>
+  </div>
+ </div>
+</section>
+
+<div class="band" aria-hidden="true"><div>Skin Fade<span>✦</span>Bart<span>✦</span>Braids<span>✦</span>Nassrasur<span>✦</span>Kids Cut<span>✦</span>Walk-ins<span>✦</span>Skin Fade<span>✦</span>Bart<span>✦</span>Braids<span>✦</span>Nassrasur<span>✦</span>Kids Cut<span>✦</span>Walk-ins<span>✦</span></div></div>
+
+<section id="preise">
+ <div class="wrap">
+  <div class="head"><div><div class="eyebrow">Leistungen</div><h2 class="disp">Preise</h2></div><p>Klare Preise, keine Überraschungen. Einfach vorbeikommen oder kurz anrufen.</p></div>
+  <div class="prices">
+   <div class="item"><div class="row"><h3>Haarschnitt</h3><i></i><b>CHF 35</b></div><p>Waschen, Schneiden, Styling</p></div>
+   <div class="item"><div class="row"><h3>Skin Fade</h3><i></i><b>CHF 40</b></div><p>Sauberer Übergang bis auf die Haut</p></div>
+   <div class="item"><div class="row"><h3>Bart trimmen</h3><i></i><b>CHF 20</b></div><p>Konturen, Form und Pflegeöl</p></div>
+   <div class="item"><div class="row"><h3>Schnitt + Bart</h3><i></i><b>CHF 50</b></div><p>Das Komplettpaket</p></div>
+   <div class="item"><div class="row"><h3>Nassrasur</h3><i></i><b>CHF 30</b></div><p>Mit heissem Tuch und Rasiermesser</p></div>
+   <div class="item"><div class="row"><h3>Braids</h3><i></i><b>ab CHF 60</b></div><p>Je nach Länge und Stil</p></div>
+   <div class="item"><div class="row"><h3>Kinder bis 12</h3><i></i><b>CHF 25</b></div><p>Schnitt für die Kleinen</p></div>
+   <div class="item"><div class="row"><h3>Augenbrauen</h3><i></i><b>CHF 10</b></div><p>Zupfen oder mit Faden</p></div>
+  </div>
+  <p class="note">Beispielpreise für diese Vorschau. Auf der fertigen Website stehen Ihre echten Leistungen und Preise.</p>
+ </div>
+</section>
+
+<section id="galerie" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><div><div class="eyebrow">Arbeiten</div><h2 class="disp">Galerie</h2></div><p>Hier erscheinen später Ihre eigenen Fotos, zum Beispiel direkt von Instagram.</p></div>
+  <div class="gal">
+   <figure><img src="img/fade.webp" alt="Skin Fade mit Bart" loading="lazy"><figcaption>Skin Fade</figcaption></figure>
+   <figure><img src="img/clipper.webp" alt="Barber mit Haarschneider" loading="lazy"><figcaption>Präzision</figcaption></figure>
+   <figure><img src="img/shave.webp" alt="Nassrasur mit Rasiermesser" loading="lazy"><figcaption>Nassrasur</figcaption></figure>
+   <div class="ig"><div class="eyebrow">Instagram</div><div class="disp">Neue Cuts jede Woche</div><a href="https://www.instagram.com/kovli.barber/" target="_blank" rel="noopener">@kovli.barber folgen →</a></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap why">
+  <div class="card"><div class="num">01</div><h3>Ohne Termin</h3><p>Spontan vorbeikommen ist kein Problem. Wer planen will, ruft kurz an und reserviert.</p></div>
+  <div class="card"><div class="num">02</div><h3>Fades &amp; Braids</h3><p>Vom klassischen Schnitt bis zum Skin Fade und geflochtenen Braids.</p></div>
+  <div class="card"><div class="num">03</div><h3>Mitten im Dorf</h3><p>An der Landstrasse 26 in Wolfhausen, schnell erreichbar aus Bubikon, Rüti und Hombrechtikon.</p></div>
+ </div>
+</section>
+
+<section id="besuch" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><div><div class="eyebrow">Besuch</div><h2 class="disp">Öffnungszeiten</h2></div></div>
+  <div class="visit">
+   <div class="box hours" id="hours">
+    <h3>Wann wir da sind</h3>
+    <div data-d="1" class="closed"><span>Montag</span><span>geschlossen</span></div>
+    <div data-d="2"><span>Dienstag</span><span>09:00 – 19:00</span></div>
+    <div data-d="3"><span>Mittwoch</span><span>09:00 – 19:00</span></div>
+    <div data-d="4"><span>Donnerstag</span><span>09:00 – 19:00</span></div>
+    <div data-d="5"><span>Freitag</span><span>09:00 – 19:00</span></div>
+    <div data-d="6"><span>Samstag</span><span>09:00 – 17:00</span></div>
+    <div data-d="0" class="closed"><span>Sonntag</span><span>geschlossen</span></div>
+   </div>
+   <div class="box">
+    <h3>So findest du uns</h3>
+    <p class="addr">The Kovli Barbershop<br>Landstrasse 26<br>8633 Wolfhausen</p>
+    <a class="btn btn-gold" href="tel:+41445588864">044 558 88 64</a>
+    <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Landstrasse+26+8633+Wolfhausen" target="_blank" rel="noopener">In Google Maps öffnen</a>
+    <div class="map" aria-hidden="true"><span>The Kovli</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>© 2026 The Kovli Barbershop · Landstrasse 26, 8633 Wolfhausen · <a href="tel:+41445588864">044 558 88 64</a></div>
+  <div>Website-Entwurf von <a href="https://digitly.ch" style="color:var(--gold)">DIGITLY</a></div>
+ </div>
+</footer>
+
+<div class="mbar"><a class="btn btn-gold" href="tel:+41445588864">Anrufen</a><a class="btn btn-line" style="background:rgba(14,14,14,.9)" href="https://www.google.com/maps/search/?api=1&query=Landstrasse+26+8633+Wolfhausen" target="_blank" rel="noopener">Route</a></div>
+
+<script>
+(function(){
+ var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Zurich'}));
+ var d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+ var row=document.querySelector('#hours [data-d="'+d+'"]'); if(row) row.classList.add('today');
+ var open=(d>=2&&d<=5&&h>=9&&h<19)||(d===6&&h>=9&&h<17);
+ var close=d===6?'17':'19';
+ document.getElementById('status').textContent=open?('Jetzt geöffnet · bis '+close+':00 Uhr'):'Gerade geschlossen · Di–Fr 9–19, Sa 9–17 Uhr';
+ if(!open) document.getElementById('dot').classList.add('off');
+})();
+</script>
+</body>
+</html>

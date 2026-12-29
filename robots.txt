@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://digitly.ch/sitemap.xml
